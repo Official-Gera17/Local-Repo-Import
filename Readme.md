@@ -1,0 +1,1 @@
+Git does not track the files and do not have an .git folder in them idf they are not a github repository.
